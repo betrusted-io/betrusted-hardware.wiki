@@ -40,6 +40,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * T_DISCHARGE:
 * ANTIGLITCH:
 * XADC:
+* BITSTREAM_INJECT:
 
 # Full test
 * All TBD
