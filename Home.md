@@ -16,7 +16,6 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * SPEAKER:
 * VIBE:
 * JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
-* UART:
 * MEMLCD: OK
 * COM: OK but latest litex introduced glitch on COM
 * REBOOT:
@@ -29,7 +28,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * EC_SPI: OK
 * EC_UART: OK
 * SOC_JTAG: OK
-* SOC_UART:
+* SOC_UART: OK
 * GYRO:
 * BACKLIGHT:
 * USB_BOOST:
