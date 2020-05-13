@@ -39,7 +39,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * VBUS_LEVEL:
 * T_DISCHARGE:
 * ANTIGLITCH:
-* XADC:
+* XADC: OK
 * BITSTREAM_INJECT:
 
 # Full test
