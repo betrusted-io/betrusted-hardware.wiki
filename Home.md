@@ -1,0 +1,45 @@
+Welcome to the betrusted-hardware wiki!
+
+For lack of a better place, here is the DVT hardware validation tracker.
+
+# Quick Test
+* SRAM: OK
+* SPINOR: OK
+* KEYBOARD: OK
+* KEYBOARD_WAKE:
+* TRNG_AVALANCHE:
+* TRNG_OSC:
+* I2C: OK
+* RTC: OK
+* RTC_ALARM: 
+* AUDIO: OK, but slight clicks. May be due to firmware issue; sounds like a single sample gone missing.
+* SPEAKER:
+* VIBE:
+* JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
+* UART:
+* MEMLCD: OK
+* COM: OK but latest litex introduced glitch on COM
+* REBOOT:
+* WIFI:
+* CHARGER:
+* GASGAUGE: OK
+* SLEEP_POWER:
+* SLEEP_WAKE:
+* SRAM_SLEEP_RETENTION: 
+* EC_SPI: OK
+* EC_UART: OK
+* SOC_JTAG: OK
+* SOC_UART:
+* GYRO:
+* BACKLIGHT:
+* USB_BOOST:
+* USB_DEVICE:
+* USB_HOST:
+* CHARGER_DETECT:
+* VBUS_LEVEL:
+* T_DISCHARGE:
+* ANTIGLITCH:
+* XADC:
+
+# Full test
+* All TBD
