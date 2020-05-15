@@ -17,7 +17,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * VIBE:
 * JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
 * MEMLCD: OK
-* COM: OK but latest litex introduced glitch on COM
+* COM: OK
 * REBOOT:
 * WIFI:
 * CHARGER:
