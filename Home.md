@@ -2,8 +2,8 @@ Welcome to the betrusted-hardware wiki!
 
 For lack of a better place, here is the DVT hardware validation tracker.
 
--on power, no tuning, board 2_L as measured at battery - 595mW
--standby, no tuning, board 2_L as measured at battery - 4.3mA @ 4.2V = 18mW
+* on power, no tuning, board 2_L as measured at battery - 595mW
+* standby, no tuning, board 2_L as measured at battery - 4.3mA @ 4.2V = 18mW
 
 # Quick Test
 * SRAM: OK
