@@ -23,10 +23,10 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * COM: OK
 * REBOOT:
 * WIFI:
-* CHARGER:
+* CHARGER: OK
 * GASGAUGE: OK
-* SLEEP_POWER:
-* SLEEP_WAKE:
+* SLEEP_POWER: OK
+* SLEEP_WAKE: OK
 * SRAM_SLEEP_RETENTION: 
 * EC_SPI: OK
 * EC_UART: OK
@@ -38,8 +38,8 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * USB_DEVICE:
 * USB_HOST:
 * CHARGER_DETECT:
-* VBUS_LEVEL:
-* T_DISCHARGE:
+* VBUS_LEVEL: OK
+* T_DISCHARGE: OK
 * ANTIGLITCH:
 * XADC: OK
 * BITSTREAM_INJECT:
