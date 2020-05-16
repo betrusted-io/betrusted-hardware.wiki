@@ -10,7 +10,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * SPINOR: OK
 * KEYBOARD: OK
 * TRNG_AVALANCHE: OK
-* TRNG_OSC:
+* TRNG_OSC: OK
 * I2C: OK
 * RTC: OK
 * RTC_ALARM: OK
