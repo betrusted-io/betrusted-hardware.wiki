@@ -4,6 +4,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 
 * on power, no tuning, board 2_L as measured at battery - 595mW
 * standby, no tuning, board 2_L as measured at battery - 4.3mA @ 4.2V = 18mW
+* ship mode, no tuning, board 2_L as measured at battery - 0.07mA-0.03mA (50/50 duty) @ 4.2V. Probably gas gauge.
 
 # Quick Test
 * SRAM: OK
