@@ -13,14 +13,14 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * TRNG_OSC:
 * I2C: OK
 * RTC: OK
-* RTC_ALARM: 
+* RTC_ALARM: OK
 * AUDIO: OK, but slight clicks. May be due to firmware issue; sounds like a single sample gone missing.
 * SPEAKER:
 * VIBE:
 * JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
 * MEMLCD: OK
 * COM: OK
-* REBOOT:
+* REBOOT: OK
 * WIFI:
 * CHARGER: OK
 * GASGAUGE: OK
@@ -28,7 +28,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * SLEEP_WAKE: OK
 * KEYBOARD_WAKE_COMBO: OK - consider introducing 100k pull-downs on sense lines
 * SHIPMODE:
-* SRAM_SLEEP_RETENTION: 
+* SRAM_SLEEP_RETENTION: OK
 * EC_SPI: OK
 * EC_UART: OK
 * SOC_JTAG: OK
