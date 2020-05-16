@@ -9,7 +9,6 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * SRAM: OK
 * SPINOR: OK
 * KEYBOARD: OK
-* KEYBOARD_WAKE:
 * TRNG_AVALANCHE: OK
 * TRNG_OSC:
 * I2C: OK
