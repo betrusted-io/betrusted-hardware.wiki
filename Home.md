@@ -27,7 +27,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * SLEEP_POWER: OK
 * SLEEP_WAKE: OK
 * KEYBOARD_WAKE_COMBO: OK - consider introducing 100k pull-downs on sense lines
-* SHIPMODE:
+* SHIPMODE: OK - requires ECO
 * SRAM_SLEEP_RETENTION: OK
 * EC_SPI: OK
 * EC_UART: OK
