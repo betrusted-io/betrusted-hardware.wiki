@@ -35,7 +35,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * EC_UART: OK
 * SOC_JTAG: OK
 * SOC_UART: OK
-* GYRO:
+* GYRO: OK (but interrupts not tested)
 * BACKLIGHT: (kbd OK LCD pending)
 * USB_BOOST:
 * USB_DEVICE:
