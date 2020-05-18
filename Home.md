@@ -40,7 +40,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * USB_BOOST:
 * USB_DEVICE:
 * USB_HOST:
-* CHARGER_DETECT:
+* CHARGER_DETECT: OK
 * VBUS_LEVEL: OK
 * T_DISCHARGE: OK
 * ANTIGLITCH: OK
