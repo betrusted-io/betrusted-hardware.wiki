@@ -38,7 +38,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * GYRO: OK (but interrupts not tested)
 * BACKLIGHT: (kbd OK LCD pending)
 * USB_BOOST: FAIL - needs work-around PCB for switchover network
-* USB_DEVICE:
+* USB_DEVICE: OK - works as wishbone target
 * USB_HOST:
 * CHARGER_DETECT: OK
 * VBUS_LEVEL: OK
