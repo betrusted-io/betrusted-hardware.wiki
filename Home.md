@@ -16,7 +16,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * I2C: OK
 * RTC: OK
 * RTC_ALARM: OK
-* AUDIO: OK, but slight clicks. May be due to firmware issue; sounds like a single sample gone missing.
+* AUDIO: OK
 * SPEAKER:
 * VIBE:
 * JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
