@@ -2,7 +2,7 @@ Welcome to the betrusted-hardware wiki!
 
 For lack of a better place, here is the DVT hardware validation tracker.
 
-* on power, no tuning, board 2_L as measured at battery - 595mW
+* on power, no tuning, board 2_L as measured at battery - 595mW (wifi off) 668mW (wifi scanning)
 * standby, no tuning, board 2_L as measured at battery - 4.3mA @ 4.2V = 18mW
 * ship mode, no tuning, board 2_L as measured at battery - 0.07mA-0.03mA (50/50 duty) @ 4.2V. Probably gas gauge.
 * backlight (keyboard strand) - +134mA at 4.15V = 0.556 watts 100% brightness
@@ -23,7 +23,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * MEMLCD: OK
 * COM: OK
 * REBOOT: OK
-* WIFI:
+* WIFI: OK
 * CHARGER: OK
 * GASGAUGE: OK
 * SLEEP_POWER: OK
