@@ -17,8 +17,8 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * RTC: OK
 * RTC_ALARM: OK
 * AUDIO: OK; note: firmware unstable after soft-boots
-* SPEAKER:
-* VIBE:
+* SPEAKER: OK
+* VIBE: OK
 * JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
 * MEMLCD: OK
 * COM: OK
