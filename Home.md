@@ -19,7 +19,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * AUDIO: OK; note: firmware unstable after soft-boots
 * SPEAKER: OK
 * VIBE: OK
-* JTAG_LOOP: Wires are there, but driver is inserting an extra `1` somewhere in the chain
+* JTAG_LOOP: Ok
 * MEMLCD: OK
 * COM: OK
 * REBOOT: OK
@@ -45,7 +45,7 @@ For lack of a better place, here is the DVT hardware validation tracker.
 * T_DISCHARGE: OK
 * ANTIGLITCH: OK
 * XADC: OK
-* BITSTREAM_INJECT:
+* BITSTREAM_INJECT: needs drivers, defer
 
 # Full test
 * All TBD
